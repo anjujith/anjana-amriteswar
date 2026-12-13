@@ -77,31 +77,6 @@
 @media(prefers-reduced-motion:reduce){.dreamcatcher{animation:none}}
 
 
-/* Mobile hero readability: keep the eyebrow legible over the bright moon */
-.hero .eyebrow{
-  display:inline-block;
-  max-width:min(90vw,440px);
-  padding:8px 14px;
-  border:1px solid rgba(216,189,136,.34);
-  border-radius:999px;
-  background:rgba(16,20,38,.78);
-  color:#f4dfb5;
-  font-size:clamp(9px,2.4vw,11px);
-  line-height:1.55;
-  letter-spacing:clamp(.08em,1.2vw,.18em);
-  text-shadow:0 1px 8px #000;
-  white-space:normal;
-}
-@media(max-width:620px){
-  .hero .eyebrow{
-    max-width:270px;
-    padding:7px 11px;
-    font-size:9px;
-    letter-spacing:.12em;
-    margin-bottom:10px;
-  }
-}
-
 </style></head><body>
 <div class="intro-screen" id="introScreen">
   <div class="intro-inner">
@@ -198,3 +173,16 @@ paintScratch();window.addEventListener('resize',paintScratch);
 
 const t=new Date('2027-04-04T11:30:00+05:30').getTime();function tick(){let d=Math.max(0,t-Date.now()),v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];document.querySelectorAll('#count b').forEach((e,i)=>e.textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);</script>
 </body></html>
+<style>
+/* Text-only hero tagline: no box, no border, no background */
+.hero .eyebrow{
+  display:inline-block;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  color:#f4dfb5;
+  font-weight:600;
+  text-shadow:0 1px 6px #000d;
+}
+</style>
